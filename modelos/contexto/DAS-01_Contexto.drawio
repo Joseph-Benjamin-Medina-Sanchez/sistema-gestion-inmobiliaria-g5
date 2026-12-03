@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="DAS-01" name="DAS-01 Contexto Global">
+    <mxGraphModel dx="1360" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="780" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame_outer" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F172A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="1330" height="750" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_tab" value="&lt;b&gt;ctx&lt;/b&gt;  DAS-01 · Diagrama de Contexto — Sistema Web de Gestión Inmobiliaria (Grupo 5)" style="shape=card;whiteSpace=wrap;html=1;size=14;flipH=1;flipV=1;fillColor=#F1F5F9;strokeColor=#0F172A;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="706" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_meta" value="SRS v1.1 · ISO/IEC/IEEE 12207:2026 §6.4.6" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="820" y="18" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v_3" value="&lt;b&gt;SISTEMA WEB DE GESTIÓN INMOBILIARIA&lt;/b&gt;&lt;br&gt;(Grupo 5 · ESPE)&lt;hr&gt;M1. Propiedades y 3 Roles&lt;br&gt;M2. Contratos PDF y Alertas&lt;br&gt;M3. Inventario Valorizado&lt;br&gt;M4. Ingresos, Garantías y Egresos&lt;br&gt;M5. Liquidaciones (PDF Airbnb)&lt;br&gt;M6. Reportes, Cierre y Bitácora" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B365D;strokeWidth=2.2;fontFamily=Arial;fontSize=11;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="220" width="400" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;Administrador del Sistema&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Rol con acceso»&lt;/i&gt;&lt;br&gt;Usuarios, asignación props, reapertura mes cerrado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="&lt;b&gt;Propietario&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Rol con acceso»&lt;/i&gt;&lt;br&gt;10 propiedades, contratos, inventario, liquidación, cierre" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="295" width="270" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="&lt;b&gt;Asistente / Contador&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Rol con acceso»&lt;/i&gt;&lt;br&gt;Facturas/egresos, reportes, contratos (por delegación)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="495" width="270" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="&lt;b&gt;Inquilino (Renta Fija)&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Actor externo · SIN cuenta»&lt;/i&gt;&lt;br&gt;Recibe recibos PDF y alertas de vencimiento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="95" width="270" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;Administrador Externo&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Actor externo · SIN cuenta»&lt;/i&gt;&lt;br&gt;Entrega informe PDF Airbnb / Recibe acta y liquidación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="245" width="270" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="&lt;b&gt;Servidor Correo SMTP&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Sistema externo»&lt;/i&gt;&lt;br&gt;Envío SMTP / STARTTLS :587 de alertas (P-09)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="405" width="270" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="v_10" value="&lt;b&gt;Almacenamiento Backups&lt;/b&gt;&lt;br&gt;&lt;i&gt;«Sistema externo»&lt;/i&gt;&lt;br&gt;Copias mensuales automáticas BD + PDF (≥ 3 ciclos, RNF-09)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="555" width="270" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="v_11" value="&lt;b&gt;Persistencia Docker: PostgreSQL 17 + Volumen Privado PDF&lt;/b&gt;&lt;br&gt;BD relacional (17 tablas · NUMERIC 12,2 · SHA-256 · bitácora)&lt;br&gt;Volumen físico fuera de BD para PDF (RN-09 / RNF-01)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.5;fontFamily=Arial;fontSize=10;fontColor=#0F172A;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="590" width="460" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12" value="Gestión cuentas,&lt;br&gt;reasignación, reapertura" style="endArrow=block;startArrow=block;html=1;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_4" target="v_3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_13" value="CRUD props, PDFs,&lt;br&gt;cobros, cierre / reportes" style="endArrow=block;startArrow=block;html=1;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_5" target="v_3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_14" value="Egresos, reportes&lt;br&gt;(y contratos delegados)" style="endArrow=block;startArrow=block;html=1;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_6" target="v_3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_15" value="Recibo PDF + Alerta correo" style="endArrow=block;html=1;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_3" target="v_7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_16" value="Informe PDF Airbnb /&lt;br&gt;Acta entrega PDF" style="endArrow=block;startArrow=block;html=1;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_3" target="v_8">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_17" value="Alertas contrato&lt;br&gt;(SMTP/STARTTLS :587)" style="endArrow=block;html=1;strokeColor=#475569;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_3" target="v_9">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_18" value="Backup mensual&lt;br&gt;(HTTPS :443 · BD+PDF)" style="endArrow=block;html=1;strokeColor=#475569;strokeWidth=1.4;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_3" target="v_10">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_19" value="SQL ACID (:5432) | Lectura/Escritura PDF (Volumen privado)" style="endArrow=block;startArrow=block;html=1;strokeColor=#047857;strokeWidth=1.5;fontFamily=Arial;fontSize=9;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_3" target="v_11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

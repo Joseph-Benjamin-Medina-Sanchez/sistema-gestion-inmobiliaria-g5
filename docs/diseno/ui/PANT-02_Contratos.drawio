@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="PANT-02" name="PANT-02 · Contratos Notariados PDF y Alertas (M2)">
+    <mxGraphModel dx="1100" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;PANT-02 · Contratos Notariados PDF y Alertas (M2)&lt;/b&gt;   |   &lt;i&gt;Actor: Propietario / Asistente Delegado · RF-11 a RF-13 · UC-03, UC-03A&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#1B365D;fontFamily=Arial;fontSize=12;fontColor=#FFFFFF;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="&lt;b&gt;Inmobiliaria G5   |   [Propiedades]  [Contratos*]  [Inventario]  [Flujo Caja]  [Liquidaciones]  [Reportes]   |   [!] 1 Contrato vence en 12 días&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=10;fontColor=#1B365D;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="82" width="1004" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="Alerta visual: [!] Contrato Local Av. Shyris vence en 12 días (Correo SMTP enviado a Propietario e Inquilino)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="132" width="1004" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="&lt;b&gt;Panel de Registro / Filtros&lt;/b&gt;&lt;hr&gt;&lt;b&gt;Registrar Nuevo Contrato Notariado&lt;/b&gt;&lt;br&gt;&lt;br&gt;Propiedad: [ Casa Cumbayá v ]&lt;br&gt;&lt;br&gt;Tipo contrato: ( ) Arrendamiento  (x) Administración&lt;br&gt;&lt;br&gt;Fecha inicio: [ 01/01/2026 ]   Vencimiento: [ 31/12/2026 ]&lt;br&gt;&lt;br&gt;Días de preaviso alerta (P-09): [ 30 días ]&lt;br&gt;&lt;br&gt;Comisión fija (RN-01): ( ) 20 %  (x) 25 %  ( ) 30 %&lt;br&gt;&lt;br&gt;Archivo PDF (&lt;= 10 MB): [ Seleccionar contrato.pdf ]&lt;br&gt;&lt;br&gt;[ Subir y Registrar Contrato ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="186" width="410" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;PROPIEDAD        | TIPO      | VIGENCIA          | COM/GARANTÍA | ESTADO   | PDF&lt;/b&gt;&lt;hr&gt;Casa Cumbayá     | Admin.    | 01/2026 - 12/2026 | Com: 25 %    | Vigente  | [Descargar]&lt;br&gt;&lt;br&gt;Depto 402 Norte  | Arrendam. | 03/2026 - 02/2027 | Gar: $1,100  | Vigente  | [Descargar]&lt;br&gt;&lt;br&gt;Local Av. Shyris | Arrendam. | 12/2025 - 12/2026 | Gar: $1,400  | PorVenc. | [Descargar]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontFamily=Courier New;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="476" y="186" width="576" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="&lt;b&gt;Validaciones y Reglas (RNF-05 · Responsivo &gt;= 360 px):&lt;/b&gt;  Valida extensión .pdf, MIME application/pdf y tamaño &lt;= 10 MB; bloquea segundo contrato de administración vigente (RN-07); PDF fuera de BD con SHA-256 (RNF-01)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;fontFamily=Arial;fontSize=9.5;fontColor=#92400E;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="632" width="1004" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

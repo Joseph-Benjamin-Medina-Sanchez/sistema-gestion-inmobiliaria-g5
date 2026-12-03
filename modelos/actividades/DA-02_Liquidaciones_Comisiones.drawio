@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="DA-02" name="DA-02 · Diagrama de Actividades UML — Liquidación Mensual y Comisiones PDF Airbnb (RN-01, 02, 06, 07)">
+    <mxGraphModel dx="1380" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1380" pageHeight="860" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame_outer" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F172A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="1350" height="830" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_tab" value="&lt;b&gt;act&lt;/b&gt;  DA-02 · Diagrama de Actividades UML — Liquidación Mensual y Comisiones PDF Airbnb (RN-01, 02, 06, 07)" style="shape=card;whiteSpace=wrap;html=1;size=14;flipH=1;flipV=1;fillColor=#F1F5F9;strokeColor=#0F172A;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="897" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_meta" value="UML 2.5 · Grupo 5 (ESPE)" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="840" y="18" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v_3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="35" y="62" width="370" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;Propietario&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="35" y="62" width="370" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="405" y="62" width="570" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="&lt;b&gt;Sistema Web (API + M5 Liquidaciones)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="405" y="62" width="570" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FDF9;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="975" y="62" width="370" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;PostgreSQL 17 / Volumen PDF&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="975" y="62" width="370" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0F172A;strokeColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="205" y="115" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v_10" value="Elegir propiedad temporal, periodo, plataforma (Airbnb/Booking/Otra) y subir informe mensual PDF" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="175" width="295" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_11" value="¿Mes abierto (RN-06)&lt;br&gt;y contrato vigente&lt;br&gt;(RN-07)?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="585" y="165" width="200" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="v_12" value="Bloquear operación (409 / 422):&lt;br&gt;Periodo cerrado o sin contrato de administración vigente" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#B91C1C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="310" width="295" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="v_13" value="Extraer por código el ingreso bruto desde PDF de Airbnb (RF-23) y calcular huella SHA-256" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="310" width="330" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="v_14" value="¿PDF legible y&lt;br&gt;monto bruto &gt;= 0&lt;br&gt;validado?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="425" width="210" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="v_15" value="Rechazar archivo o permitir corrección previa del monto antes de confirmar" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#B91C1C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="438" width="295" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="v_16" value="Consultar % comisión (20/25/30 %) del contrato vigente (RN-01); calcular comisión y neto en NUMERIC(12,2) con idempotencia (RF-25)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="560" width="350" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="v_17" value="Guardar PDF de informe en VolumenPrivadoPDF (RN-09) fuera de la base de datos" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="210" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_18" value="Transacción ACID PostgreSQL 17: Guardar Informe, Liquidación (bruto, comisión, neto) y Bitácora UTC" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="375" width="300" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="v_19" value="Devolver liquidación exacta a 2 decimales (0 centavos error) hacia UI_Liquidaciones" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="555" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_20" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0F172A;strokeColor=#0F172A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="202" y="695" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="e_21" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#0F172A;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_9" target="v_10">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_22" value="PDF + Periodo" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_10" target="v_11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_23" value="[No]" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_11" target="v_12">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="490" y="212" /><mxPoint x="490" y="344" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_24" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_12" target="v_20">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="50" y="344" /><mxPoint x="50" y="712" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_25" value="[Sí]" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_11" target="v_13">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_26" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#0F172A;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_13" target="v_14">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_27" value="[No]" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_14" target="v_15">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_28" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_15" target="v_20">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_29" value="[Sí: Validado]" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_14" target="v_16">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_30" value="Guardar PDF" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_16" target="v_17">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="925" y="599" /><mxPoint x="925" y="246" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_31" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_17" target="v_18">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_32" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_18" target="v_19">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_33" value="Liquidación confirmada (201 Created)" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_19" target="v_20">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1160" y="712" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="v_34" value="&lt;i&gt;Trazabilidad SRS v1.1: HU-18, HU-19 · RF-23, RF-24, RF-25 · RNF-01, RNF-02, RNF-03, RNF-04 · Reglas: RN-01, RN-02, RN-06, RN-07, RN-09.&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=9;fontColor=#475569;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="35" y="804" width="1310" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
