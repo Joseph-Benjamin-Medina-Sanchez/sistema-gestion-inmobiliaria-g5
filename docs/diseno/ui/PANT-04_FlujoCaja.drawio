@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="PANT-04" name="PANT-04 · Cobros Renta Fija, Garantías y Egresos (M4)">
+    <mxGraphModel dx="1100" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;PANT-04 · Cobros Renta Fija, Garantías y Egresos (M4)&lt;/b&gt;   |   &lt;i&gt;Actor: Propietario / Asistente-Contador · RF-18 a RF-22 · UC-05&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#1B365D;fontFamily=Arial;fontSize=12;fontColor=#FFFFFF;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="&lt;b&gt;Inmobiliaria G5   |   [Propiedades]  [Contratos]  [Inventario]  [Flujo Caja*]  [Liquidaciones]  [Reportes]   |   Periodo: Nov 2026 [ABIERTO]&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=10;fontColor=#1B365D;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="82" width="1004" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="Pestañas:  [ * Cobro Renta Fija ]    [ Garantías en Custodia ]    [ Egresos Operativos ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="132" width="1004" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="&lt;b&gt;Panel de Registro / Filtros&lt;/b&gt;&lt;hr&gt;&lt;b&gt;Registrar Cobro / Egreso Operativo&lt;/b&gt;&lt;br&gt;&lt;br&gt;Propiedad: [ Depto 402 Norte (Renta Fija) v ]&lt;br&gt;&lt;br&gt;Periodo: [ Noviembre 2026 v ]   Monto ($): [ 550.00 ]&lt;br&gt;&lt;br&gt;Forma de pago: [ Transferencia Bancaria v ]&lt;br&gt;&lt;br&gt;[ Registrar Cobro y Emitir Recibo PDF ]&lt;br&gt;&lt;br&gt;--------------------------------------------&lt;br&gt;&lt;br&gt;Categoría egreso: [ Alícuota / Luz / Agua / Mant. v ]&lt;br&gt;&lt;br&gt;[ ] Confirmo excepción contractual (RN-03 en fija)&lt;br&gt;&lt;br&gt;[ Registrar Egreso ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="186" width="410" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;FECHA      | PROPIEDAD        | CONCEPTO / RECIBO      | MONTO      | PDF&lt;/b&gt;&lt;hr&gt;05/11/2026 | Depto 402 Norte  | Canon Nov · #000142    | + $550.00  | [Recibo]&lt;br&gt;&lt;br&gt;06/11/2026 | Local Av. Shyris | Canon Nov · #000143    | + $700.00  | [Recibo]&lt;br&gt;&lt;br&gt;10/11/2026 | Casa Cumbayá     | Egreso: Luz / Agua     | - $ 95.40  | [Comp.]&lt;br&gt;&lt;br&gt;01/03/2026 | Depto 402 Norte  | Garantía (En custodia) |   $1,100.00| [No util.]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontFamily=Courier New;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="476" y="186" width="576" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="&lt;b&gt;Validaciones y Reglas (RNF-05 · Responsivo &gt;= 360 px):&lt;/b&gt;  Sin moras ni pagos parciales (P-13); garantía en custodia separada de utilidad (RN-11); pide confirmación si es servicio/alícuota del inquilino (RN-03); bloquea si mes cerrado (409)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;fontFamily=Arial;fontSize=9.5;fontColor=#92400E;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="632" width="1004" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

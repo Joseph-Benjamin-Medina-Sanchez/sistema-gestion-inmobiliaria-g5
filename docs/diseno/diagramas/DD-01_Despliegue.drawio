@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="DD-01-Despliegue" name="DD-01 Despliegue UML 2.5">
+    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="820" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame_outer" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F172A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="1370" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_tab" value="&lt;b&gt;dep&lt;/b&gt;  [DD-01 · Despliegue - Sistema Web de Gestión Inmobiliaria]" style="shape=card;whiteSpace=wrap;html=1;size=14;flipH=1;flipV=1;fillColor=#F1F5F9;strokeColor=#0F172A;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="430" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_meta" value="Notación UML 2.5 · Grupo 5 (ESPE) · SRS v1.1 (Sec. 2.2, 5.2, 5.3 y Anexo B)" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="860" y="18" width="510" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node_client" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEEF8;strokeColor=#6D9EB9;strokeWidth=1.3;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="62" width="420" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_client" value="«device»&lt;br&gt;&lt;b&gt;Dispositivo del Usuario (PC / Móvil)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="55" y="66" width="400" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="node_browser" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF5FB;strokeColor=#83AFC5;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="98" width="390" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_browser" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Navegador Web (Chrome / Firefox / Edge)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="70" y="101" width="370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_chrome" value="Chrome" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/googlechrome/EA4335;html=1;align=center;fontFamily=Arial;fontSize=8;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="135" y="128" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_firefox" value="Firefox" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/firefoxbrowser/FF7139;html=1;align=center;fontFamily=Arial;fontSize=8;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="242" y="128" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_edge" value="Edge" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/microsoftedge/0C7CFF;html=1;align=center;fontFamily=Arial;fontSize=8;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="348" y="128" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="art_client_web" value="«artifact» &lt;b&gt;ClienteWeb_Inmobiliaria&lt;/b&gt; (HTML5 / CSS3 / JS ES6+ · Bootstrap 5 · Chart.js)&lt;br&gt;[!] RNF-05 / RNF-08: Responsivo ≥ 360 px · Cookie HttpOnly (30 min)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCFF;strokeColor=#A3B9C5;strokeWidth=1.1;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="72" y="170" width="366" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="node_scm_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.3;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="56" width="395" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_scm_title" value="&lt;b&gt;Gestión de Configuración y Control de Versiones&lt;/b&gt;&lt;br&gt;(ISO/IEC/IEEE 12207:2026 §6.3.5 - Anexo B)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="970" y="60" width="320" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_github" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/github/181717;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1296" y="63" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_git" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/git/F05032;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1324" y="63" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="node_github" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF0;strokeColor=#8794A5;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="975" y="92" width="365" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_github" value="«external · SCM»  &lt;b&gt;Repositorio Git (GitHub - Grupo 5)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="985" y="95" width="345" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_git_1" value="«artifact» Ramas: main → develop → feature/*" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#B7C0CA;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="988" y="118" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="art_git_2" value="«artifact» docker-compose.yml, Dockerfiles Alpine, db/schema.sql y migraciones" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#B7C0CA;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="988" y="146" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="art_git_3" value="«artifact» Código fuente y pruebas automatizadas (cobertura ≥ 70 %)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#B7C0CA;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="988" y="174" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_git" value="[!] ANEXO B: Prohibido subir .env, contraseñas o datos personales reales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#FCA5A5;fontFamily=Arial;fontSize=8;fontColor=#991B1B;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="988" y="202" width="340" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="node_vps" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=1.5;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="275" width="1310" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_vps" value="«device · servidor de producción»&lt;br&gt;&lt;b&gt;DigitalOcean Droplet Basic : Ubuntu Server 22.04 x64&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="340" y="280" width="560" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_do" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/digitalocean/0080FF;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="283" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_ubuntu" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/ubuntu/E95420;html=1;" vertex="1" parent="1">
+          <mxGeometry x="945" y="283" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_vps" value="[!] RIESGO R-01: 1 vCPU / 1 GB RAM / 25 GB SSD (Aplicar mem_limit)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#FCA5A5;fontFamily=Arial;fontSize=8.5;fontColor=#991B1B;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="990" y="284" width="348" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="node_apache" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="62" y="328" width="205" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_apache" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Apache2 (Host)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#78350F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="334" width="185" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="art_apache_vhosts" value="&lt;b&gt;VirtualHosts Existentes&lt;/b&gt;&lt;br&gt;(Puertos 80 / 443 sin alterar)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="74" y="370" width="181" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="art_apache_proxy" value="«artifact» &lt;b&gt;Proxy Inverso SSL/TLS&lt;/b&gt;&lt;br&gt;443 → 127.0.0.1:8080" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontFamily=Arial;fontSize=8.5;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="74" y="424" width="181" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_apache" value="Apache2" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/apache/D22128;html=1;align=center;fontFamily=Arial;fontSize=8;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="142" y="486" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_apache" value="[!] SEC-2.4: No abrir :8080 público" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#F59E0B;fontFamily=Arial;fontSize=8;fontColor=#92400E;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="74" y="576" width="181" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="node_docker" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="315" y="324" width="1023" height="296" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_docker" value="«executionEnvironment»  &lt;b&gt;Docker Engine + Docker Compose (Red aislada: inmobiliaria_net)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10.5;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="330" y="328" width="760" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_docker" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/docker/2496ED;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1256" y="328" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_alpine" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/alpinelinux/0D597F;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1294" y="328" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node_fe" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEFFC;strokeColor=#3B82F6;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="330" y="358" width="295" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_fe" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Contenedor : frontend&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#1E3A8A;" vertex="1" parent="1">
+          <mxGeometry x="340" y="361" width="275" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="spec_fe" value="Nginx Alpine | 127.0.0.1:8080 | RAM máx: 64 MB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=8;fontColor=#1E40AF;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="388" width="275" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_fe" value="«artifact» &lt;b&gt;Vistas_UI_Estaticas&lt;/b&gt; (HTML5/CSS3/JS · Bootstrap 5 · Chart.js)&lt;br&gt;• M1 Propiedades y Renta · M2 Contratos PDF y Alertas&lt;br&gt;• M3 Inventario Valorizado · M4 Ingresos y Egresos&lt;br&gt;• M5 Liquidaciones y Comisiones · M6 Reportes Financieros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5FBFF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=7.8;fontColor=#17212B;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="413" width="275" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_html5" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/html5/E34F26;html=1;" vertex="1" parent="1">
+          <mxGeometry x="355" y="489" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_css3" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/css3/1572B6;html=1;" vertex="1" parent="1">
+          <mxGeometry x="405" y="489" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_js" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/javascript/F7DF1E;html=1;" vertex="1" parent="1">
+          <mxGeometry x="455" y="489" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_bootstrap" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/bootstrap/7952B3;html=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="489" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_chartjs" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/chartdotjs/FF6384;html=1;" vertex="1" parent="1">
+          <mxGeometry x="555" y="489" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_fe" value="[!] R-01: Sin build Node en VPS (solo archivos estáticos)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=7.8;fontColor=#1E3A8A;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="520" width="275" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node_be" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E2F5;strokeColor=#7C3AED;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="680" y="358" width="320" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_be" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Contenedor : backend&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#4C1D95;" vertex="1" parent="1">
+          <mxGeometry x="690" y="361" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="spec_be" value="Node.js 20 LTS + Express | Puerto: 3000 | RAM máx: 384 MB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C4B5FD;fontFamily=Arial;fontSize=8;fontColor=#5B21B6;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="690" y="388" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_be_1" value="«artifact» &lt;b&gt;API_REST_Auth_RBAC&lt;/b&gt;&lt;br&gt;(Express, helmet, bcrypt, express-session · 401/403 · 30 min)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBF7FD;strokeColor=#C4B5FD;fontFamily=Arial;fontSize=7.8;fontColor=#17212B;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="690" y="413" width="300" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="art_be_2" value="«artifact» &lt;b&gt;Módulos_Negocio&lt;/b&gt; (pg SQL, decimal.js, Parser PDF)&lt;br&gt;• M1 Propiedades · M2 Contratos PDF · M3 Inventario&lt;br&gt;• M4 Ingresos/Egresos · M5 Liquidaciones · M6 Reportes/Cierre" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBF7FD;strokeColor=#C4B5FD;fontFamily=Arial;fontSize=7.8;fontColor=#17212B;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="690" y="449" width="300" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_node" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/nodedotjs/5FA04E;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="497" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_express" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/express/000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="497" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_npm" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/npm/CB3837;html=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="497" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="warn_be" value="[!] RNF-02 / R-04: Evitar float JS (decimal.js + NUMERIC 12,2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#C4B5FD;fontFamily=Arial;fontSize=7.8;fontColor=#5B21B6;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="690" y="520" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node_db" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EA;strokeColor=#059669;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="1055" y="358" width="268" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_db" value="«executionEnvironment»&lt;br&gt;&lt;b&gt;Contenedor : postgres&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#065F46;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="361" width="248" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="spec_db" value="PostgreSQL 17 Alpine | Puerto: 5432 | RAM máx: 256 MB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6EE7B7;fontFamily=Arial;fontSize=7.8;fontColor=#047857;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="388" width="248" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_db_1" value="«artifact» &lt;b&gt;Motor PostgreSQL 17&lt;/b&gt;&lt;br&gt;(Transacciones ACID, FK, CHECK)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5FCF8;strokeColor=#6EE7B7;fontFamily=Arial;fontSize=8;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="413" width="248" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="art_db_2" value="«artifact» &lt;b&gt;BD_inmobiliaria (MER-01)&lt;/b&gt;&lt;br&gt;17 tablas · NUMERIC(12,2) · Bitácora UTC&lt;br&gt;Solo rutas, metadatos y SHA-256 (sin PDFs)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5FCF8;strokeColor=#6EE7B7;fontFamily=Arial;fontSize=8;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="454" width="248" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_pg" value="PostgreSQL 17" style="shape=image;verticalLabelPosition=right;verticalAlign=middle;labelPosition=left;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/postgresql/4169E1;html=1;fontFamily=Arial;fontSize=8.5;fontColor=#065F46;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1135" y="514" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vol_pdf" value="&lt;b&gt;Volumen Docker: pdf_storage_vol&lt;/b&gt; (/var/lib/inmobiliaria/pdfs)&lt;br&gt;[!] RNF-01 / RN-09: Fuera de BD · Acceso solo vía API RBAC + SHA-256" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#10B981;strokeWidth=1.2;fontFamily=Arial;fontSize=8;fontColor=#065F46;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="330" y="568" width="445" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="vol_pg" value="&lt;b&gt;Volumen Docker: pg_data_vol&lt;/b&gt; (/var/lib/postgresql/data)&lt;br&gt;Persistencia de 17 tablas e histórico 2026 tras reinicio (RNF-06)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#10B981;strokeWidth=1.2;fontFamily=Arial;fontSize=8;fontColor=#065F46;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="915" y="568" width="408" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="node_smtp" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EDF4;strokeColor=#64748B;strokeWidth=1.3;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="675" width="380" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_smtp" value="«device · external»  &lt;b&gt;Servidor de Correo Externo (SMTP)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="370" y="679" width="360" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_smtp" value="&lt;b&gt;Gmail / Brevo (SMTP / STARTTLS :587)&lt;/b&gt;&lt;br&gt;[!] RIESGO SMTP: Credenciales .env local y cuota diaria (P-09)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontFamily=Arial;fontSize=8;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="375" y="704" width="310" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_gmail" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/gmail/EA4335;html=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="713" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node_bkp" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EDF4;strokeColor=#64748B;strokeWidth=1.3;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="675" width="430" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_bkp" value="«device · external»  &lt;b&gt;Almacenamiento Externo (Backups)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="830" y="679" width="410" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="art_bkp" value="&lt;b&gt;Cloudflare R2 / Backblaze B2 (S3 · HTTPS :443)&lt;/b&gt;&lt;br&gt;[!] RNF-09: Retención ≥ 3 ciclos mensuales (BD + PDF, máx. 10 GB)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontFamily=Arial;fontSize=8;fontColor=#17212B;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="835" y="704" width="340" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_cf" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/cloudflare/F38020;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1186" y="713" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_b2" value="" style="shape=image;imageAspect=0;aspect=fixed;image=https://cdn.simpleicons.org/backblaze/E21E29;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1216" y="713" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;NOTACIÓN UML 2.5 (dep):&lt;/b&gt;   Nodo «device»   |   «executionEnvironment»   |   Artefacto «artifact»   |   Volumen Persistente SSD   |   —— Ruta de Comunicación   |   - - &gt; «release / SSH deploy» / «mount»   |   [!] Riesgo / Restricción" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=8.5;fontColor=#334155;align=center;" vertex="1" parent="1">
+          <mxGeometry x="45" y="772" width="1310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="e_client_apache" value="HTTPS / TLS ≥ 1.2&lt;br&gt;(Puerto 443 Público)" style="endArrow=block;startArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.5;fontSize=8.5;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_client" target="node_apache">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_apache_fe" value="HTTP :8080&lt;br&gt;(Localhost)" style="endArrow=block;startArrow=block;html=1;rounded=0;strokeColor=#B45309;strokeWidth=1.4;fontSize=8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_apache" target="node_fe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fe_be" value="REST / JSON&lt;br&gt;Multipart :3000" style="endArrow=block;startArrow=block;html=1;rounded=0;strokeColor=#6D28D9;strokeWidth=1.4;fontSize=8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_fe" target="node_be">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_be_db" value="SQL / TCP&lt;br&gt;:5432" style="endArrow=block;startArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontSize=8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_be" target="node_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_git_vps" value="«release / SSH deploy»&lt;br&gt;docker compose up -d" style="dashed=1;dashPattern=6 4;endArrow=open;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.3;fontSize=8.5;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_scm_box" target="node_vps">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_be_pdf" value="«mount»" style="dashed=1;dashPattern=4 4;endArrow=open;html=1;rounded=0;strokeColor=#059669;strokeWidth=1.3;fontSize=8;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_be" target="vol_pdf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_db_pgvol" value="«mount»" style="dashed=1;dashPattern=4 4;endArrow=open;html=1;rounded=0;strokeColor=#059669;strokeWidth=1.3;fontSize=8;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_db" target="vol_pg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_be_smtp" value="SMTP / STARTTLS&lt;br&gt;Puerto 587" style="endArrow=block;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.3;fontSize=8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_be" target="node_smtp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="654" />
+              <mxPoint x="550" y="654" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_be_bkp" value="HTTPS (Mensual)&lt;br&gt;Puerto 443" style="endArrow=block;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.3;fontSize=8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="node_be" target="node_bkp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="654" />
+              <mxPoint x="1035" y="654" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

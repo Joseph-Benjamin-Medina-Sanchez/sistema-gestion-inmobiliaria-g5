@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="PANT-03" name="PANT-03 · Inventario Valorizado y Acta de Entrega PDF (M3)">
+    <mxGraphModel dx="1100" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;PANT-03 · Inventario Valorizado y Acta de Entrega PDF (M3)&lt;/b&gt;   |   &lt;i&gt;Actor: Propietario · RF-14 a RF-17 · UC-04&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#1B365D;fontFamily=Arial;fontSize=12;fontColor=#FFFFFF;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="&lt;b&gt;Inmobiliaria G5   |   [Propiedades]  [Contratos]  [Inventario*]  [Flujo Caja]  [Liquidaciones]  [Reportes]   |   Propiedad: Casa Cumbayá&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=10;fontColor=#1B365D;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="82" width="1004" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="VALOR PATRIMONIAL ACTIVO (RN-04):  $ 4,850.00     |     [ + Agregar Ítem ]     [ Generar Acta de Entrega PDF ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="132" width="1004" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="&lt;b&gt;Panel de Registro / Filtros&lt;/b&gt;&lt;hr&gt;&lt;b&gt;Alta de Ítem / Baja y Reemplazo&lt;/b&gt;&lt;br&gt;&lt;br&gt;Descripción: [ Microondas Digital 25L ]&lt;br&gt;&lt;br&gt;Marca: [ Oster ]   Categoría: [ Electrodoméstico v ]&lt;br&gt;&lt;br&gt;Cantidad: [ 1 ]    Precio unitario ($): [ 195.00 ]&lt;br&gt;&lt;br&gt;Estado: [ Nuevo / Bueno / Regular / Dañado v ]&lt;br&gt;&lt;br&gt;Motivo baja (si aplica): [ Daño / Robo / Desgaste v ]&lt;br&gt;&lt;br&gt;Reemplaza a ítem anterior: [ #12 Microondas Samsung v ]&lt;br&gt;&lt;br&gt;[ Guardar Ítem ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="186" width="410" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;ÍTEM             | MARCA   | CANT | P. UNIT | ESTADO       | ACCIÓN&lt;/b&gt;&lt;hr&gt;Smart TV 55&quot;     | LG      |  1   | $650.00 | Bueno        | [Editar] [Baja]&lt;br&gt;&lt;br&gt;Juego Comedor    | Colineal|  1   | $900.00 | Nuevo        | [Editar] [Baja]&lt;br&gt;&lt;br&gt;Refrigeradora    | Indurama|  1   | $780.00 | Bueno        | [Editar] [Baja]&lt;br&gt;&lt;br&gt;Microondas (#12) | Samsung |  1   | $180.00 | Dado de baja | Reemp: #19" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontFamily=Courier New;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="476" y="186" width="576" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="&lt;b&gt;Validaciones y Reglas (RNF-05 · Responsivo &gt;= 360 px):&lt;/b&gt;  Los ítems 'Dado de baja' NO suman al valor patrimonial (RN-04); cantidad &gt; 0 y precio &gt;= 0 (CHECK); no modela cobros automáticos de reposición (P-04)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;fontFamily=Arial;fontSize=9.5;fontColor=#92400E;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="632" width="1004" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

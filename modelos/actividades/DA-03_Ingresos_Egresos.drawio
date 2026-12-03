@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="DA-03" name="DA-03 · Diagrama de Actividades UML — Registro de Ingresos, Garantías y Egresos (RN-02, 03, 06, 11)">
+    <mxGraphModel dx="1380" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1380" pageHeight="860" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame_outer" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F172A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="1350" height="830" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_tab" value="&lt;b&gt;act&lt;/b&gt;  DA-03 · Diagrama de Actividades UML — Registro de Ingresos, Garantías y Egresos (RN-02, 03, 06, 11)" style="shape=card;whiteSpace=wrap;html=1;size=14;flipH=1;flipV=1;fillColor=#F1F5F9;strokeColor=#0F172A;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="882" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_meta" value="UML 2.5 · Grupo 5 (ESPE)" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="840" y="18" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v_3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="35" y="62" width="380" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;Propietario / Asistente-Contador&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="35" y="62" width="380" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="415" y="62" width="550" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="&lt;b&gt;Sistema Web (API + M4 Flujo Caja)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="415" y="62" width="550" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FDF9;strokeColor=#94A3B8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="965" y="62" width="380" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;PostgreSQL 17 / Volumen PDF&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="965" y="62" width="380" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0F172A;strokeColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="208" y="115" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v_10" value="Registrar movimiento: Cobro renta fija, Garantía en custodia o Egreso operativo (monto &gt; 0)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="175" width="295" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_11" value="¿Rol autorizado,&lt;br&gt;monto &gt; 0 y&lt;br&gt;mes abierto?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="590" y="165" width="200" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="v_12" value="Rechazar (403 / 409 / 422):&lt;br&gt;Sin permisos, importe inválido o mes cerrado (RN-06)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#B91C1C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="305" width="295" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="v_13" value="¿Tipo de&lt;br&gt;operación?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="590" y="305" width="200" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="v_14" value="Cobro renta fija (sin mora ni parciales) o Garantía separada en custodia (no entra en utilidad, RN-02/11)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="525" y="445" width="330" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="v_15" value="¿Egreso servicios o&lt;br&gt;alícuota inquilino&lt;br&gt;en renta fija?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="565" width="220" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="v_16" value="Solicitar confirmación explícita de excepción contractual (RF-22) antes de guardar egreso" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="450" width="295" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_17" value="Si es cobro renta fija: Generar Recibo PDF con número secuencial único en VolumenPrivadoPDF" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="195" width="300" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="v_18" value="Guardar movimiento en PostgreSQL 17 (NUMERIC 12,2), comprobante/SHA-256 y Bitácora UTC" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="365" width="300" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="v_19" value="Actualizar flujo de caja y habilitar descarga de Recibo PDF en UI_IngresosYEgresos" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9.5;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="560" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_20" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0F172A;strokeColor=#0F172A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="206" y="705" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="e_21" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#0F172A;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#0F172A;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_9" target="v_10">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_22" value="JSON / Comprobante" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_10" target="v_11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_23" value="[No]" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_11" target="v_12">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="500" y="212" /><mxPoint x="500" y="339" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_24" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#B91C1C;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B91C1C;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_12" target="v_20">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="52" y="339" /><mxPoint x="52" y="722" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_25" value="[Sí]" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_11" target="v_13">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_26" value="[Cobro / Garantía]" style="endArrow=block;html=1;rounded=0;strokeColor=#6D28D9;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#6D28D9;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_13" target="v_14">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_27" value="[Egreso]" style="endArrow=block;html=1;rounded=0;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B45309;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_13" target="v_15">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="895" y="351" /><mxPoint x="895" y="613" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_28" value="Recibo + BD" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_14" target="v_17">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="930" y="480" /><mxPoint x="930" y="233" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_29" value="[Sí: Excepción]" style="endArrow=block;html=1;rounded=0;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#B45309;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_15" target="v_16">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="222" y="613" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_30" value="[Confirmado]" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_16" target="v_18">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="445" y="486" /><mxPoint x="445" y="535" /><mxPoint x="945" y="535" /><mxPoint x="945" y="406" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_31" value="[No: Regla normal]" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_15" target="v_18">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="690" y="690" /><mxPoint x="945" y="690" /><mxPoint x="945" y="406" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_32" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#047857;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#047857;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_17" target="v_18">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_33" value="" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_18" target="v_19">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_34" value="Operación completada (201)" style="endArrow=block;html=1;rounded=0;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Arial;fontSize=9;fontColor=#1D4ED8;fontStyle=1;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v_19" target="v_20">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1155" y="722" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="v_35" value="&lt;i&gt;Trazabilidad SRS v1.1: HU-15, HU-16, HU-17 · RF-18 a RF-22 · RNF-01, RNF-02, RNF-03, RNF-04 · Reglas: RN-02, RN-03, RN-06, RN-09, RN-11.&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=9;fontColor=#475569;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="35" y="804" width="1310" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

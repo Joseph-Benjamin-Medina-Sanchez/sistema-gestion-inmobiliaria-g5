@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Grupo5-ESPE">
+  <diagram id="PANT-05" name="PANT-05 · Carga PDF Airbnb y Liquidación Mensual (M5)">
+    <mxGraphModel dx="1100" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="v_4" value="&lt;b&gt;PANT-05 · Carga PDF Airbnb y Liquidación Mensual (M5)&lt;/b&gt;   |   &lt;i&gt;Actor: Propietario · RF-23 a RF-25 · UC-06, DS-01&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#1B365D;fontFamily=Arial;fontSize=12;fontColor=#FFFFFF;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1040" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v_5" value="&lt;b&gt;Inmobiliaria G5   |   [Propiedades]  [Contratos]  [Inventario]  [Flujo Caja]  [Liquidaciones*]  [Reportes]   |   Periodo: Oct 2026 [ABIERTO]&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontFamily=Arial;fontSize=10;fontColor=#1B365D;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="82" width="1004" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_6" value="Propiedad temporal: [ Casa Cumbayá v ]   |   Contrato Admin. vigente: #08 (Comisión fija: 25 % · RN-01)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="132" width="1004" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="v_7" value="&lt;b&gt;Panel de Registro / Filtros&lt;/b&gt;&lt;hr&gt;&lt;b&gt;1. Seleccionar Plataforma y Subir PDF&lt;/b&gt;&lt;br&gt;&lt;br&gt;Plataforma: [ Airbnb / Booking / + Otra v ]&lt;br&gt;&lt;br&gt;Periodo: [ Octubre 2026 v ]&lt;br&gt;&lt;br&gt;Informe mensual PDF: [ airbnb_oct_2026.pdf ]&lt;br&gt;&lt;br&gt;[ Extraer Ingreso por Código ]&lt;br&gt;&lt;br&gt;&lt;b&gt;2. Validar y Confirmar Liquidación&lt;/b&gt;&lt;br&gt;&lt;br&gt;Monto bruto editable (validación): [ 2400.00 ]&lt;br&gt;&lt;br&gt;[ Confirmar Liquidación Definitiva ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;fontFamily=Arial;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="186" width="410" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_8" value="&lt;b&gt;CONCEPTO DE LIQUIDACIÓN MENSUAL           | CÁLCULO SERVIDOR (NUMERIC 12,2)&lt;/b&gt;&lt;hr&gt;Plataforma seleccionada                   | Airbnb (Catálogo extensible)&lt;br&gt;&lt;br&gt;Archivo cargado (SHA-256 verificado)      | airbnb_octubre_2026.pdf&lt;br&gt;&lt;br&gt;Ingreso Bruto extraído por código (RF-23) | $ 2,400.00  [x] Validado&lt;br&gt;&lt;br&gt;(-) Comisión Administrador Externo (25 %) | $   600.00&lt;br&gt;&lt;br&gt;(=) NETO PARA EL PROPIETARIO              | $ 1,800.00&lt;br&gt;&lt;br&gt;Estado de registro                        | Pendiente de confirmar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;fontFamily=Courier New;fontSize=10;fontColor=#0F172A;align=left;verticalAlign=top;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="476" y="186" width="576" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v_9" value="&lt;b&gt;Validaciones y Reglas (RNF-05 · Responsivo &gt;= 360 px):&lt;/b&gt;  Bloquea si no hay contrato de administración vigente (422 · RN-07) o si el mes está cerrado (409 · RN-06); idempotencia impide duplicar liquidaciones (RF-25); 0 centavos de error (RNF-02)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F59E0B;fontFamily=Arial;fontSize=9.5;fontColor=#92400E;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="48" y="632" width="1004" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
