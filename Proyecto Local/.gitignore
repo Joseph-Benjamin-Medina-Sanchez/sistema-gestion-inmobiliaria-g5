@@ -1,0 +1,22 @@
+# Entorno y secretos (prohibido versionar — RNF-08 / SRS §5.4)
+.env
+.env.local
+.env.*.local
+
+# Dependencias y artefactos de build/test
+node_modules/
+backend/node_modules/
+coverage/
+backend/coverage/
+*.log
+npm-debug.log*
+
+# Almacenamiento local temporal de PDFs fuera de Docker
+local_pdfs/
+backend/local_pdfs/
+
+# Archivos de sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

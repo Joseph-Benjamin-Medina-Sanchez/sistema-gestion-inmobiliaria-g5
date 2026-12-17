@@ -1,0 +1,93 @@
+# ==============================================================================
+# Docker Compose — Sistema Web de Gestión Inmobiliaria (Grupo 5 · ESPE)
+# Trazabilidad: SRS v1.1 (RNF-06, §2.4), DADS v1.1 (ADR-01, ADR-02, DD-01)
+# Límites RAM en VPS 1 vCPU / 1 GB RAM: 64 MB + 384 MB + 256 MB = 704 MB tope
+# ==============================================================================
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: inmo_postgres
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-bd_inmobiliaria}
+      POSTGRES_USER: ${POSTGRES_USER:-inmo_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-inmo_dev_2026}
+      TZ: UTC
+    volumes:
+      - pg_data_vol:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./db/seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    networks:
+      - inmobiliaria_net
+    expose:
+      - "5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-inmo_user} -d ${POSTGRES_DB:-bd_inmobiliaria}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: inmo_backend
+    restart: unless-stopped
+    mem_limit: 384m
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3000
+      DATABASE_URL: postgresql://${POSTGRES_USER:-inmo_user}:${POSTGRES_PASSWORD:-inmo_dev_2026}@postgres:5432/${POSTGRES_DB:-bd_inmobiliaria}
+      SESSION_SECRET: ${SESSION_SECRET:-grupo5_dev_session_secret_cambiar_en_produccion_2026}
+      SESSION_TTL_MINUTES: ${SESSION_TTL_MINUTES:-30}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PDF_STORAGE_PATH: /var/lib/inmobiliaria/pdfs
+      MAX_PDF_SIZE_BYTES: ${MAX_PDF_SIZE_BYTES:-10485760}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_SECURE: ${SMTP_SECURE:-false}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      SMTP_FROM: ${SMTP_FROM:-Sistema Gestion Inmobiliaria G5 <no-reply@inmobiliaria-g5.local>}
+      TZ: UTC
+    volumes:
+      - pdf_storage_vol:/var/lib/inmobiliaria/pdfs
+    networks:
+      - inmobiliaria_net
+    expose:
+      - "3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: inmo_frontend
+    restart: unless-stopped
+    mem_limit: 64m
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8080}:80"
+    networks:
+      - inmobiliaria_net
+
+networks:
+  inmobiliaria_net:
+    driver: bridge
+
+volumes:
+  pg_data_vol:
+    driver: local
+  pdf_storage_vol:
+    driver: local
